@@ -1,0 +1,66 @@
+Institute Rankings Dashboard: Analysis Report
+Top 100 Indian institutes analysed by score, rank and location. Tool: Power BI.
+
+1. Overview
+This report summarises a Power BI dashboard that analyses the top 100 ranked institutes in India. The dashboard lets a reader see, at a glance, how institutes are scored, how rank relates to score, and where the ranked institutes are located.
+Objectives
+•	Summarise the overall scoring picture of the top 100 institutes.
+•	Identify the leading institutes and how far ahead they are.
+•	Show how score relates to rank across the full list.
+•	Show geographic spread across states and cities.
+
+2. Key metrics
+Metric	Value
+Institutes analysed	100
+Cities covered	62
+Average score	57.76
+Highest score	87.31 (IIT Madras)
+The 100 institutes are spread over 62 cities, which means many cities host only one ranked institute. The average score of 57.76 sits well below the top score of 87.31, showing that a small group of institutes pulls far ahead of the rest.
+
+3. Top five institutes
+Rank	Institute	Score	State	City
+1	Indian Institute of Technology Madras	87.31	Tamil Nadu	Chennai
+2	Indian Institute of Science	85.00	Karnataka	Bengaluru
+3	Indian Institute of Technology Bombay	81.62	Maharashtra	Mumbai
+4	Indian Institute of Technology Delhi	80.67	Delhi	New Delhi
+5	Indian Institute of Technology Kanpur	77.25	Uttar Pradesh	Kanpur
+The top five span about 10 points, from 87.31 down to 77.25. IIT Madras leads IISc by 2.31 points, while the gap between the third and fourth places is under one point. Four of the five are IITs, and the leaders sit in five different states, so top-tier performance is not concentrated in one region.
+
+4. Score versus rank
+The scatter plot of rank against score shows a steep curve:
+•	At the top, scores are widely spread. Moving from rank 1 to rank 5 costs roughly 10 points.
+•	Further down, the points bunch tightly. By rank 27 the score is already 60.13, and the remaining 73 institutes fall between roughly 49 and 60.
+•	Practical meaning: in the lower and middle part of the list, a one or two point change in score can move an institute many places, whereas at the top the same change barely alters position.
+Tied scores
+The detail table shows that ties exist and share a rank:
+•	Rank 27: IIT Indore and Kalinga Institute of Industrial Technology, both 60.13.
+•	Rank 64: Institute of Chemical Technology (Mumbai) and UPES (Dehradun), both 53.22.
+Ties at these positions confirm how compressed the mid-table scores are.
+
+5. Geographic distribution
+The city-wise map plots every institute by location. Because 62 cities host 100 institutes, ranked institutions are widely distributed rather than limited to a few metros, although cities such as Mumbai appear more than once (IIT Bombay and the Institute of Chemical Technology in this sample). Users can also use the state and city columns in the detail table to filter and compare regions.
+
+6. Dashboard design
+Component	Purpose
+KPI cards	Institute count, average score, highest score, number of cities
+Map	City-wise distribution of institutes
+Bar chart	Top 5 institutes by score
+Scatter plot	Relationship between score and rank
+Detail table	Rank, institute, score, state, city
+
+7. Key findings
+1.	A small elite group leads: the top five score 77 to 87, against an overall average of 57.76.
+2.	Scores are compressed below rank 27, so rank is sensitive to small score differences there.
+3.	Ties occur at several ranks, so rank alone should not be read as a precise measure of difference.
+4.	Ranked institutes are spread across 62 cities, showing broad geographic coverage.
+
+8. Limitations and next steps
+•	The dashboard shows a single overall score. It does not break the score into components such as teaching, research or outcomes, so it cannot explain why an institute ranks where it does.
+•	It covers one snapshot. Adding data from earlier years would allow trend analysis.
+•	A state-level summary (count and average score per state) and a filter for institute type would make comparisons easier.
+
+9. How to open
+1.	Install Power BI Desktop.
+2.	Download Institue_Rankings.pbix from the project repository and open it.
+Repository: https://github.com/Manya192005/Institue_Rankings
+
